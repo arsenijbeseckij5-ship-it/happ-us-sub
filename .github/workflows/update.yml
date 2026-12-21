@@ -1,0 +1,43 @@
+name: Update Muse VPN
+
+on:
+  schedule:
+    - cron: "0 6-20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-muse-vpn
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Xray
+        run: |
+          mkdir -p bin
+          curl -sL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip
+          unzip -o -q /tmp/xray.zip xray -d bin
+          chmod +x bin/xray
+          bin/xray version | head -1
+      - name: Build subscription
+        run: python3 build.py
+      - name: Commit updated subscription
+        run: |
+          git config user.name "muse-vpn-bot"
+          git config user.email "actions@github.com"
+          git add muse-vpn.txt muse-vpn.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update Muse VPN subscription"
+            git push
+          fi
