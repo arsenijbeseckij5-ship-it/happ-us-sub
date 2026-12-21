@@ -1,0 +1,21 @@
+{
+  "headers": [
+    {
+      "source": "/muse-vpn.json",
+      "headers": [
+        { "key": "profile-title", "value": "Muse VPN" },
+        { "key": "profile-update-interval", "value": "12" },
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
+      "source": "/muse-vpn.txt",
+      "headers": [
+        { "key": "profile-title", "value": "Muse VPN" },
+        { "key": "profile-update-interval", "value": "12" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}
