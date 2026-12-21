@@ -247,7 +247,7 @@ def main():
         return 1
     body = "#profile-title: Misty VPN\n#profile-update-interval: 12\n" + "\n".join(chosen) + "\n"
     sub = base64.b64encode(body.encode()).decode()
-    with open(os.path.join(WORK, "muse-vpn.txt"), "w") as f:
+    with open(os.path.join(WORK, "misty-vpn.txt"), "w") as f:
         f.write(sub + "\n")
     with open(os.path.join(WORK, "keys.txt"), "w") as f:
         f.write(body)
@@ -320,7 +320,7 @@ def write_json_subscription(chosen):
         ob = to_xray_outbound(link, None)
         ob["tag"] = "proxy"
         profiles.append(_profile(name, [ob]))
-    with open(os.path.join(WORK, "muse-vpn.json"), "w") as f:
+    with open(os.path.join(WORK, "misty-vpn.json"), "w") as f:
         json.dump(profiles, f, ensure_ascii=False, indent=2)
     return len(profiles)
 

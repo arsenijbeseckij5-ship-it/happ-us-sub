@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/muse-vpn.json",
+      "source": "/misty-vpn.json",
       "headers": [
         { "key": "profile-title", "value": "Misty VPN" },
         { "key": "profile-update-interval", "value": "12" },
@@ -10,7 +10,7 @@
       ]
     },
     {
-      "source": "/muse-vpn.txt",
+      "source": "/misty-vpn.txt",
       "headers": [
         { "key": "profile-title", "value": "Misty VPN" },
         { "key": "profile-update-interval", "value": "12" },
