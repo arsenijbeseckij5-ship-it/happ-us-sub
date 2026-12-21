@@ -1,6 +1,8 @@
+#profile-title: Muse VPN
+#profile-update-interval: 12
 [
   {
-    "remarks": "Muse VPN 🇺🇸 AUTO",
+    "remarks": "🇺🇸 AUTO — лучший сервер",
     "log": {
       "loglevel": "warning"
     },
@@ -403,7 +405,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, San Jose",
+    "remarks": "🇺🇸 United States, San Jose | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -499,7 +501,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States | 🌐",
+    "remarks": "🇺🇸 United States | 🌐 | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -592,7 +594,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -685,7 +687,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -778,7 +780,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, San Jose",
+    "remarks": "🇺🇸 United States, San Jose | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -874,7 +876,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -970,7 +972,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1066,7 +1068,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1159,7 +1161,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States, Elk Grove Village",
+    "remarks": "🇺🇸 United States, Elk Grove Village | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1252,7 +1254,7 @@
     }
   },
   {
-    "remarks": "Muse VPN — United States | 🌐",
+    "remarks": "🇺🇸 United States | 🌐 | [BL]",
     "log": {
       "loglevel": "warning"
     },
