@@ -245,7 +245,7 @@ def main():
     if len(chosen) < 10:
         print(f"ABORT: only {len(chosen)} working, keeping previous subscription files", file=sys.stderr)
         return 1
-    body = "#profile-title: Muse VPN\n#profile-update-interval: 12\n" + "\n".join(chosen) + "\n"
+    body = "#profile-title: Misty VPN\n#profile-update-interval: 12\n" + "\n".join(chosen) + "\n"
     sub = base64.b64encode(body.encode()).decode()
     with open(os.path.join(WORK, "muse-vpn.txt"), "w") as f:
         f.write(sub + "\n")
