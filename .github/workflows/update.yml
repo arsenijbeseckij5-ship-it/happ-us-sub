@@ -1,4 +1,4 @@
-name: Update Muse VPN
+name: Update Misty VPN
 
 on:
   schedule:
@@ -32,9 +32,9 @@ jobs:
         run: python3 build.py
       - name: Commit updated subscription
         run: |
-          git config user.name "muse-vpn-bot"
+          git config user.name "misty-vpn-bot"
           git config user.email "actions@github.com"
-          git add muse-vpn.txt muse-vpn.json
+          git add misty-vpn.txt misty-vpn.json
           if git diff --cached --quiet; then
             echo "No changes"
           else
