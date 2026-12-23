@@ -56,7 +56,7 @@
             "alpn": [
               "h2"
             ],
-            "fingerprint": "chrome"
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
             "path": "/",
@@ -71,11 +71,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.99.0",
+              "address": "ipviip.kingmna.com",
               "port": 443,
               "users": [
                 {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
+                  "id": "802a12fe-44f6-450e-91db-c1c796d6550e",
                   "encryption": "none"
                 }
               ]
@@ -86,13 +86,13 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "fingerprint": "chrome"
+            "serverName": "englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
             "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
+            "host": "",
+            "mode": "stream-one"
           }
         }
       },
@@ -102,11 +102,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.99.0",
+              "address": "dh4vwwgmsx80v.cloudfront.net",
               "port": 443,
               "users": [
                 {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
+                  "id": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
                   "encryption": "none"
                 }
               ]
@@ -114,19 +114,17 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "alpn": [
-              "h2"
-            ],
-            "fingerprint": "unsafe"
+            "serverName": "dh4vwwgmsx80v.cloudfront.net",
+            "fingerprint": "chrome"
           },
-          "xhttpSettings": {
-            "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
+          "wsSettings": {
+            "path": "/Cpanel/logs/api/key65456454564",
+            "headers": {
+              "Host": ""
+            }
           }
         }
       },
@@ -155,12 +153,12 @@
             "alpn": [
               "http/1.1"
             ],
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "wsSettings": {
             "path": "/Cpanel/logs/api/key65456454564",
             "headers": {
-              "Host": ""
+              "Host": "dh4vwwgmsx80v.cloudfront.net"
             }
           }
         }
@@ -195,7 +193,7 @@
           "wsSettings": {
             "path": "/Cpanel/logs/api/key65456454564",
             "headers": {
-              "Host": "dh4vwwgmsx80v.cloudfront.net"
+              "Host": ""
             }
           }
         }
@@ -206,69 +204,32 @@
         "settings": {
           "vnext": [
             {
-              "address": "dh4vwwgmsx80v.cloudfront.net",
+              "address": "loirepoint.top",
               "port": 443,
               "users": [
                 {
-                  "id": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dh4vwwgmsx80v.cloudfront.net",
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/logs/api/key65456454564",
-            "headers": {
-              "Host": ""
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "loirepoint.top",
+            "fingerprint": "ios",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
       {
         "tag": "proxy-7",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "dh4vwwgmsx80v.cloudfront.net",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dh4vwwgmsx80v.cloudfront.net",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/logs/api/key65456454564",
-            "headers": {
-              "Host": ""
-            }
-          }
-        }
-      },
-      {
-        "tag": "proxy-8",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -303,16 +264,46 @@
         }
       },
       {
+        "tag": "proxy-8",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "loirepoint.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "loirepoint.top",
+            "fingerprint": "chrome",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
         "tag": "proxy-9",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "188.114.99.0",
+              "address": "b555a3t.de17.dunmore.icu",
               "port": 443,
               "users": [
                 {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
+                  "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
                   "encryption": "none"
                 }
               ]
@@ -320,19 +311,14 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "alpn": [
-              "h2"
-            ],
-            "fingerprint": "chrome"
-          },
-          "xhttpSettings": {
-            "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "b555a3t.de17.dunmore.icu",
+            "fingerprint": "firefox",
+            "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
+            "shortId": "d27691e9594ce748",
+            "spiderX": "/"
           }
         }
       },
@@ -342,32 +328,27 @@
         "settings": {
           "vnext": [
             {
-              "address": "aws27-a0b2.ir-learn.com",
+              "address": "189.74.115.12",
               "port": 443,
               "users": [
                 {
-                  "id": "535dc4e2-6a46-423e-9dd8-256fbd31d1c6",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "aws27-a0b2.ir-learn.com",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60",
-            "headers": {
-              "Host": ""
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
@@ -477,7 +458,7 @@
             "alpn": [
               "h2"
             ],
-            "fingerprint": "chrome"
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
             "path": "/",
@@ -517,7 +498,7 @@
     }
   },
   {
-    "remarks": "🌐 Anycast-IP | 🇺🇸 | [BL]",
+    "remarks": "🇬🇧 United Kingdom, London | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -554,11 +535,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.99.0",
+              "address": "ipviip.kingmna.com",
               "port": 443,
               "users": [
                 {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
+                  "id": "802a12fe-44f6-450e-91db-c1c796d6550e",
                   "encryption": "none"
                 }
               ]
@@ -569,109 +550,13 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "fingerprint": "chrome"
+            "serverName": "englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
             "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🌐 Anycast-IP | 🇺🇸 | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "188.114.99.0",
-              "port": 443,
-              "users": [
-                {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "alpn": [
-              "h2"
-            ],
-            "fingerprint": "unsafe"
-          },
-          "xhttpSettings": {
-            "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
+            "host": "",
+            "mode": "stream-one"
           }
         }
       },
@@ -759,10 +644,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dh4vwwgmsx80v.cloudfront.net",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "wsSettings": {
             "path": "/Cpanel/logs/api/key65456454564",
@@ -953,6 +835,9 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dh4vwwgmsx80v.cloudfront.net",
+            "alpn": [
+              "http/1.1"
+            ],
             "fingerprint": "chrome"
           },
           "wsSettings": {
@@ -994,7 +879,7 @@
     }
   },
   {
-    "remarks": "🇫🇷 France, Paris | 🌐 | [BL]",
+    "remarks": "🇫🇷 France | [*CIDR]",
     "log": {
       "loglevel": "warning"
     },
@@ -1031,32 +916,27 @@
         "settings": {
           "vnext": [
             {
-              "address": "dh4vwwgmsx80v.cloudfront.net",
+              "address": "loirepoint.top",
               "port": 443,
               "users": [
                 {
-                  "id": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dh4vwwgmsx80v.cloudfront.net",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/logs/api/key65456454564",
-            "headers": {
-              "Host": ""
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "loirepoint.top",
+            "fingerprint": "ios",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
@@ -1188,7 +1068,7 @@
     }
   },
   {
-    "remarks": "🌐 Anycast-IP | 🇺🇸 | [BL]",
+    "remarks": "🇫🇷 France | [*CIDR]",
     "log": {
       "loglevel": "warning"
     },
@@ -1225,31 +1105,27 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.99.0",
+              "address": "loirepoint.top",
               "port": 443,
               "users": [
                 {
-                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "usa.fortunate.de5.net",
-            "alpn": [
-              "h2"
-            ],
-            "fingerprint": "chrome"
-          },
-          "xhttpSettings": {
-            "path": "/",
-            "host": "usa.fortunate.de5.net",
-            "mode": "packet-up"
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "loirepoint.top",
+            "fingerprint": "chrome",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
@@ -1284,7 +1160,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 United States, Boardman | 🌐 | [BL]",
+    "remarks": "🇹🇷 Turkey, Ümraniye | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1321,11 +1197,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "aws27-a0b2.ir-learn.com",
+              "address": "b555a3t.de17.dunmore.icu",
               "port": 443,
               "users": [
                 {
-                  "id": "535dc4e2-6a46-423e-9dd8-256fbd31d1c6",
+                  "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
                   "encryption": "none"
                 }
               ]
@@ -1333,20 +1209,14 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "aws27-a0b2.ir-learn.com",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60",
-            "headers": {
-              "Host": ""
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "b555a3t.de17.dunmore.icu",
+            "fingerprint": "firefox",
+            "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
+            "shortId": "d27691e9594ce748",
+            "spiderX": "/"
           }
         }
       },
@@ -1381,7 +1251,7 @@
     }
   },
   {
-    "remarks": "🇫🇷 France, Paris | 🌐 | [BL]",
+    "remarks": "🇦🇹 Austria | [*CIDR]",
     "log": {
       "loglevel": "warning"
     },
@@ -1418,32 +1288,211 @@
         "settings": {
           "vnext": [
             {
-              "address": "aws42-b672.ir-learn.com",
+              "address": "189.74.115.12",
               "port": 443,
               "users": [
                 {
-                  "id": "d0f9bd6e-5ceb-4301-9a03-76050d9da62b",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "aws42-b672.ir-learn.com",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
-          },
-          "wsSettings": {
-            "path": "/Cpanel/Api/Logs/key=73qqppc6h3ntm908w51bo6q3zib9xku68owga72eak0c6uo0tvmaleaufj3o16b7",
-            "headers": {
-              "Host": ""
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇦🇹 Austria | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "189.74.115.12",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
             }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "safari",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇦🇹 Austria | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "danubeflow.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
@@ -1570,7 +1619,7 @@
     }
   },
   {
-    "remarks": "🇹🇷 Turkey, Ümraniye | [BL]",
+    "remarks": "🇺🇸 United States, Orem | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1607,12 +1656,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "b555a3t.de17.dunmore.icu",
+              "address": "13a9c6t.de3.brisbyne.shop",
               "port": 443,
               "users": [
                 {
-                  "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-                  "encryption": "none"
+                  "id": "1b60a0a8-1e24-491e-9445-038a790721af",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -1622,10 +1672,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "b555a3t.de17.dunmore.icu",
-            "fingerprint": "safari",
-            "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
-            "shortId": "d27691e9594ce748",
+            "serverName": "13a9c6t.de3.brisbyne.shop",
+            "fingerprint": "firefox",
+            "publicKey": "3vKMynzZG8z1lMaqpL92hRDTRqY0nEmG6elLjZt4GFs",
+            "shortId": "9208a7485c010536",
             "spiderX": "/"
           }
         }
@@ -1661,7 +1711,7 @@
     }
   },
   {
-    "remarks": "🇹🇷 Turkey, Ümraniye | [BL]",
+    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -1698,12 +1748,109 @@
         "settings": {
           "vnext": [
             {
-              "address": "b555a3t.de17.dunmore.icu",
+              "address": "cc74a7x.pl14.hopnode.icu",
               "port": 443,
               "users": [
                 {
-                  "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+                  "id": "2fd63417-41cd-49a4-837f-19b897ac218f",
                   "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "cc74a7x.pl14.hopnode.icu",
+            "fingerprint": "firefox",
+            "publicKey": "sLvv7hDWYAukucL0Yi3xfIOxy6soTbHnqN69pXwkNlk",
+            "shortId": "1cd0297ec7670866",
+            "spiderX": "/"
+          },
+          "xhttpSettings": {
+            "path": "/54cfbde32d13",
+            "host": "",
+            "mode": "auto"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇦🇹 Austria | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "danubeflow.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -1713,10 +1860,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "b555a3t.de17.dunmore.icu",
-            "fingerprint": "chrome",
-            "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
-            "shortId": "d27691e9594ce748",
+            "serverName": "danubeflow.top",
+            "fingerprint": "qq",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
             "spiderX": "/"
           }
         }
@@ -1844,7 +1991,7 @@
     }
   },
   {
-    "remarks": "🇪🇪 Estonia, Tallinn | [BL]",
+    "remarks": "🇦🇹 Austria | [*CIDR]",
     "log": {
       "loglevel": "warning"
     },
@@ -1881,11 +2028,471 @@
         "settings": {
           "vnext": [
             {
-              "address": "4d4f0et.ee5.tidalnest.shop",
+              "address": "danubeflow.top",
               "port": 443,
               "users": [
                 {
-                  "id": "63752397-93b6-4508-960e-d02af372e220",
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "edge",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇦🇹 Austria | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "189.74.115.12",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "danubeflow.top",
+            "fingerprint": "chrome",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇵🇱 Poland | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "189.74.116.85",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "visladata.top",
+            "fingerprint": "qq",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇵🇱 Poland | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "189.74.116.85",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "visladata.top",
+            "fingerprint": "edge",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇵🇱 Poland | [*CIDR]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "visladata.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "visladata.top",
+            "fingerprint": "safari",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇹🇷 Turkey, Ümraniye | [BL]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "b555a3t.de17.dunmore.icu",
+              "port": 443,
+              "users": [
+                {
+                  "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
                   "encryption": "none"
                 }
               ]
@@ -1896,10 +2503,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "4d4f0et.ee5.tidalnest.shop",
-            "fingerprint": "chrome",
-            "publicKey": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-            "shortId": "e8295d03424ff37a",
+            "serverName": "b555a3t.de17.dunmore.icu",
+            "fingerprint": "qq",
+            "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
+            "shortId": "d27691e9594ce748",
             "spiderX": "/"
           }
         }
@@ -2031,852 +2638,6 @@
     }
   },
   {
-    "remarks": "🇪🇪 Estonia, Tallinn | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "4d4f0et.ee5.tidalnest.shop",
-              "port": 443,
-              "users": [
-                {
-                  "id": "63752397-93b6-4508-960e-d02af372e220",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "4d4f0et.ee5.tidalnest.shop",
-            "fingerprint": "firefox",
-            "publicKey": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-            "shortId": "e8295d03424ff37a",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇪🇪 Estonia, Tallinn | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "4d4f0et.ee5.tidalnest.shop",
-              "port": 443,
-              "users": [
-                {
-                  "id": "63752397-93b6-4508-960e-d02af372e220",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "4d4f0et.ee5.tidalnest.shop",
-            "fingerprint": "chrome",
-            "publicKey": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-            "shortId": "e8295d03424ff37a",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "19636dx.pl15.hollins.pics",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8bb9eb74-b75c-42a5-8679-eec47e8169ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "19636dx.pl15.hollins.pics",
-            "fingerprint": "chrome",
-            "publicKey": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM",
-            "shortId": "466cbc3ae8aac71c",
-            "spiderX": "/"
-          },
-          "xhttpSettings": {
-            "path": "/b8781628721c",
-            "host": "",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇩🇪 Germany, Frankfurt am Main (Innenstadt I) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "494bbfx.de38.lindqvist.icu",
-              "port": 443,
-              "users": [
-                {
-                  "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "494bbfx.de38.lindqvist.icu",
-            "fingerprint": "edge",
-            "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
-            "shortId": "3c339eb4b445bd10",
-            "spiderX": "/"
-          },
-          "xhttpSettings": {
-            "path": "/d93a7e7df7f1",
-            "host": "494bbfx.de38.lindqvist.icu",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "c739cet.pl15.hollins.pics",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d6b80449-6d23-40cf-9308-77613f9c765a",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "c739cet.pl15.hollins.pics",
-            "fingerprint": "chrome",
-            "publicKey": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
-            "shortId": "4fe1be6dc5eb3a59",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "19636dx.pl15.hollins.pics",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8bb9eb74-b75c-42a5-8679-eec47e8169ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "19636dx.pl15.hollins.pics",
-            "fingerprint": "edge",
-            "publicKey": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM",
-            "shortId": "466cbc3ae8aac71c",
-            "spiderX": "/"
-          },
-          "xhttpSettings": {
-            "path": "/b8781628721c",
-            "host": "19636dx.pl15.hollins.pics",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇬🇧 United Kingdom, London | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "ad3b88t.se5.h1clayd.shop",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "ad3b88t.se5.h1clayd.shop",
-            "fingerprint": "firefox",
-            "publicKey": "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM",
-            "shortId": "72970fffa25bc747",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "19636dx.pl15.hollins.pics",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8bb9eb74-b75c-42a5-8679-eec47e8169ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "19636dx.pl15.hollins.pics",
-            "fingerprint": "firefox",
-            "publicKey": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM",
-            "shortId": "466cbc3ae8aac71c",
-            "spiderX": "/"
-          },
-          "xhttpSettings": {
-            "path": "/b8781628721c",
-            "host": "19636dx.pl15.hollins.pics",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇵🇱 Poland, Warsaw (Śródmieście) | [BL]",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "1.1.1.1"
-      ],
-      "queryStrategy": "UseIPv4"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "19636dx.pl15.hollins.pics",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8bb9eb74-b75c-42a5-8679-eec47e8169ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "19636dx.pl15.hollins.pics",
-            "fingerprint": "chrome",
-            "publicKey": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM",
-            "shortId": "466cbc3ae8aac71c",
-            "spiderX": "/"
-          },
-          "xhttpSettings": {
-            "path": "/b8781628721c",
-            "host": "19636dx.pl15.hollins.pics",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16",
-            "127.0.0.0/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "port": "0-65535",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
     "remarks": "🇹🇷 Turkey, Ümraniye | [BL]",
     "log": {
       "loglevel": "warning"
@@ -2930,7 +2691,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "b555a3t.de17.dunmore.icu",
-            "fingerprint": "firefox",
+            "fingerprint": "chrome",
             "publicKey": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
             "shortId": "d27691e9594ce748",
             "spiderX": "/"
@@ -2968,7 +2729,7 @@
     }
   },
   {
-    "remarks": "🇸🇬 Singapore, Singapore | 🌐 | [BL]",
+    "remarks": "🇵🇱 Poland | [*CIDR]",
     "log": {
       "loglevel": "warning"
     },
@@ -3005,32 +2766,27 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.17.70.206",
-              "port": 8443,
+              "address": "189.74.116.85",
+              "port": 443,
               "users": [
                 {
-                  "id": "bb92a111-892e-48a9-ab64-18e263edd643",
-                  "encryption": "none"
+                  "id": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "freenettunneling.sahanwickraramasinghe.tech",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "360"
-          },
-          "wsSettings": {
-            "path": "/",
-            "headers": {
-              "Host": "freenettunneling.sahanwickraramasinghe.tech"
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "visladata.top",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": "/"
           }
         }
       },
@@ -3065,7 +2821,7 @@
     }
   },
   {
-    "remarks": "🇸🇬 Singapore, Singapore | 🌐 | [BL]",
+    "remarks": "🇳🇱 The Netherlands, Enschede | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -3102,11 +2858,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.66.40.229",
-              "port": 2096,
+              "address": "graphics.assetdeliverynet.com",
+              "port": 443,
               "users": [
                 {
-                  "id": "4574ff5c-01b6-4eb2-a32a-aaaef69a3d62",
+                  "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
                   "encryption": "none"
                 }
               ]
@@ -3114,20 +2870,17 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "freenettunneling.sahanwickraramasinghe.tech",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "graphics.assetdeliverynet.com",
+            "fingerprint": "firefox",
+            "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+            "shortId": "b76dcf9e1183fe1b",
+            "spiderX": "/"
           },
-          "wsSettings": {
-            "path": "/",
-            "headers": {
-              "Host": "freenettunneling.sahanwickraramasinghe.tech"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-yandex"
           }
         }
       },
@@ -3162,7 +2915,7 @@
     }
   },
   {
-    "remarks": "🇸🇬 Singapore, Singapore | 🌐 | [BL]",
+    "remarks": "🇪🇪 Estonia, Tallinn | [BL]",
     "log": {
       "loglevel": "warning"
     },
@@ -3199,11 +2952,200 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.17.70.206",
-              "port": 8443,
+              "address": "b5b930x.fi25.corvelin.icu",
+              "port": 443,
               "users": [
                 {
-                  "id": "bb92a111-892e-48a9-ab64-18e263edd643",
+                  "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "b5b930x.fi25.corvelin.icu",
+            "fingerprint": "chrome",
+            "publicKey": "oGEmJ164aSuzh_vyYvIcRCu2oc9QzkfzrgqfB3FsTHg",
+            "shortId": "cee657a8f6697f18",
+            "spiderX": "/"
+          },
+          "xhttpSettings": {
+            "path": "/2431c3ab8af8",
+            "host": "b5b930x.fi25.corvelin.icu",
+            "mode": "auto"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🌐 Anycast-IP | 🇺🇸 | [BL]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.98.0",
+              "port": 443,
+              "users": [
+                {
+                  "id": "b1671405-ffaa-4aed-811b-40855d3be66a",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "usa.fortunate.de5.net",
+            "fingerprint": "chrome"
+          },
+          "xhttpSettings": {
+            "path": "/",
+            "host": "usa.fortunate.de5.net",
+            "mode": "packet-up"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "127.0.0.0/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "port": "0-65535",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🌐 Anycast-IP | 🇩🇪 | [BL]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "1.1.1.1"
+      ],
+      "queryStrategy": "UseIPv4"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.99.137",
+              "port": 2083,
+              "users": [
+                {
+                  "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
                   "encryption": "none"
                 }
               ]
@@ -3214,16 +3156,12 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "freenettunneling.sahanwickraramasinghe.tech",
-            "alpn": [
-              "http/1.1"
-            ],
-            "fingerprint": "chrome"
+            "serverName": "site.check-looks.space"
           },
           "wsSettings": {
             "path": "/",
             "headers": {
-              "Host": "freenettunneling.sahanwickraramasinghe.tech"
+              "Host": "site.check-looks.space"
             }
           }
         }
